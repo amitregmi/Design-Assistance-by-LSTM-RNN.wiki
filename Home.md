@@ -8,6 +8,6 @@ Milestone
 1. [Pre-Processing Big Data](Pre-Processing-Big-Data)
 3. [SeriesID to Vector representation](SeriesID2Vector-Representation)
 4. Design Sequence data creation
-5. Visualizing cluster data 
+5. [Visualizing cluster data](Visualizing-Cluster-Data) 
 7. LSTM RNN network 
 
