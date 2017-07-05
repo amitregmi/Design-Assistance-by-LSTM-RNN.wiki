@@ -1,5 +1,9 @@
-# Design Navigation with Deep Learning
+# Purpose and Motivation
 
+Understanding the design context or designer’s sentiment 
+Navigate current design and recommend next parts using Deep Learning (LSTM RNN)
+
+Milestone
 1. [Pre-Processing Big Data](Pre-Processing-Big-Data)
 3. SeriesID to Vector representation
 4. Design Sequence data creation
