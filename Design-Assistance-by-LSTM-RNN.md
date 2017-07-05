@@ -1,7 +1,7 @@
 # Purpose and Motivation
 
-a. Understanding the design context or designer’s sentiment 
-b. Navigate current design and recommend next parts using Deep Learning (LSTM RNN)
+* a. Understanding the design context or designer’s sentiment 
+* b. Navigate current design and recommend next parts using Deep Learning (LSTM RNN)
 
 Milestone
 1. [Pre-Processing Big Data](Pre-Processing-Big-Data)
